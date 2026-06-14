@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_sas_testing_data_null",
+  "source_file": "SAS_Testing.sas",
+  "source_blob_sha": "2b123f8fb0a357ae5a42a3448ffb1cecc6e58d5c",
+  "source_commit": "0ac4c45a1f49f5f8e837105751caa0ad8c75eec2",
+  "tier": "as_is",
+  "notes": "SAS_Testing.sas shipped unchanged: an empty DATA _null_ step that compiles and runs, plus a request for installed-product info. The DATA step executes cleanly; run completes status=ok with no errors."
+}

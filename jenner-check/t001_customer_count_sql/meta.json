@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count_sql",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "ba0b39b10be590c25403ad3977e75dc20bc18962",
+  "source_commit": "0ac4c45a1f49f5f8e837105751caa0ad8c75eec2",
+  "tier": "mock_data",
+  "notes": "Customer_Count.sql holds two bare COUNT(*) queries against external tables customers and gender. Wrapped the unchanged queries in PROC SQL and supplied minimal mock customers (8 rows) and gender (3 rows) tables via autoexec datalines so the counts run in isolation."
+}
